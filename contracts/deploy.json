@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "CowrieLaunch8fad",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
